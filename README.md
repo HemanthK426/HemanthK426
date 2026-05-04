@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hemanth Baradwaj Kosuri
+# Hemanth Kosuri
 
 **Data Engineer · AWS · Apache Spark · Kafka · Healthcare & Pharma Data**
 
